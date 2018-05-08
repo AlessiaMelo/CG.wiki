@@ -18,7 +18,7 @@ Existem duas principais opções para visualizar o que foi feito até o momento:
 
 ## Recursos Utilizados
 * Vertex Shader e Fragment Shader definidos pelo grupo.
-* 3 Matrizes de transformação definidas para cada objeto, construídas em CPU e passadas ao Vertex Shader.
+* 2 Matrizes de transformação definidas para cada objeto, construídas em CPU e passadas ao Vertex Shader.
 * 1 Matrix de projeção definida para toda a cena, também construída em CPU e passada ao Vertex Shader.
 * 2 Modelos utilizados, a TIE Fighter e o asteroide. 
 
