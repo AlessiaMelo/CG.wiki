@@ -11,7 +11,7 @@ No momento, apenas são mostrados na tela dois objetos que serão utilizados no 
 Os requisitos imprescindíveis para rodar o jogo são ter uma versão razoavelmente recente do Node.js instalado em sua máquina e o NPM, para o caso das opções que envolvem clonar o projeto.
 
 Existem duas principais opções para visualizar o que foi feito até o momento:
-* Clonar o projeto, usar o comando **npm install** e então **npm run dev **, isso deixará um http server em **localhost: 8080** pronto exibindo o projeto.
+* Clonar o projeto, usar o comando **npm install** e então **npm run dev**, isso deixará um http server em **localhost: 8080** pronto exibindo o projeto.
 * Clonar o projeto, usar **npm install** e simplesmente rodar um http server de sua preferência para rodar o index.html e visualizar o projeto em funcionamento. 
 
 É necessário utilizar o server em vez de apenas abrir o index.html no navegador por questões de segurança dos próprios que não permitem carregamento de arquivos e portanto dos modelos que serão carregados e mostrados na tela.  
