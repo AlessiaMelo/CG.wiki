@@ -20,6 +20,11 @@ E é issae, divirta-se experimentando o joguim.
 
 ## Recursos Utilizados
 * Objetos: Millenium Falcon, cilindro que compõe propulsor da Falcon, semiesfera que compõe o propulsor também, cilindros que são os tiros, asteroide grande, asteroide meio feio, asteroide de gelo, TIE Fighter e por fim mas não menos importante, esfera que contém todo o cenário do jogo. 
-* Shaders próprios: Vertex e Fragment Shaders para gerar a Iluminação de Phong no meteoro pequeno,   
+* Shaders próprios: Vertex e Fragment Shaders para gerar o Modelo de Iluminação de Phong no meteoro pequeno, Vextex e Fragment Shaders próprios para gerar o efeito de brilho dos tiros e do propulsor da Falcon e Shaders customizados também para gerar o efeito de textura que faz o asteroide de gelo parecer feito de gelo.
+*Texturas: Textura de espaço que cobre todo o fundo, textura para a Falcon, tipos de asteroide grande e de gelo, TIE Fighter e do efeito de disparo dos canhões laser.
+*Alteração de posicionamento da câmera, sendo possíveis duas posições.
+*Curva de Bezier cúbica que dita a trajetória que as TIE Fighter irão performar, sendo gerada com pontos inicial e de controle aleatórios. 
+*Segmentos de retas que definem as trajetórias dos asteroides todos, com ponto inicial aleatório. 
+
 
   
