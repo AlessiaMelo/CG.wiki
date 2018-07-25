@@ -49,11 +49,12 @@ E é issae, divirta-se experimentando o joguim.
 
 * Animação hierárquica montada para os propulsores da nave, onde quando a nave se movimenta os propulsores fazem movimentos próprios, calculados em relação ao movimento que a Falcon está fazendo em intenção de acompanha-la mantendo o efeito de brilho e iluminação que eles devem ter.
 
+* Outro movimento hierarquizado é o de articulação entre a translação e rotação que a nave faz sobre seu próprio eixo quando o jogador movimenta-a em uma direção. Esse movimento é calculado também sobre e portanto é relativo a direção em que a nave está indo, produzindo uma rotação em direções que fazem com que a nave pareça estar virando para o lado que ela está transladando passando a impressão de movimento mais suave e realista para o jogador quando ele anda com a nave durante a partida.
+
 ## Recursos Extras Utilizados
-* Shaders próprios: Vertex e Fragment Shaders para gerar o Modelo de Iluminação de Phong no meteoro pequeno, Vextex e Fragment Shaders próprios para gerar o efeito de brilho dos tiros, do propulsor da Falcon e da animação de explosão no game over e Shaders customizados também para gerar o efeito de textura que faz o asteroide de gelo parecer feito de gelo.
-* Animação carregada que é exibida em loop quando a nave do jogador é abatida, com a tela de Game Over.
-* Animação com CSS que é utilizada para fazer o efeito do letreiro de Star Wars na introdução do jogo.
- 
+* Shaders próprios: Vextex e Fragment Shaders próprios para gerar o efeito de brilho dos tiros, do propulsor da Falcon e da animação de explosão no game over e shaders customizados também para gerar o efeito de sobreposição e combinação de textura que faz o asteroide de gelo parecer feito de gelo.
 
+* Animação carregada de arquivo que é exibida em loop quando a nave do jogador é abatida, com a tela de Game Over.
 
-  
+* Animação feita com CSS3 que é utilizada para fazer o efeito do letreiro de Star Wars na introdução do jogo.
+   
