@@ -52,9 +52,19 @@ E é issae, divirta-se experimentando o joguim.
 * Outro movimento hierarquizado é o de articulação entre a translação e rotação que a nave faz sobre seu próprio eixo quando o jogador movimenta-a em uma direção. Esse movimento é calculado também sobre e portanto é relativo a direção em que a nave está indo, produzindo uma rotação em direções que fazem com que a nave pareça estar virando para o lado que ela está transladando passando a impressão de movimento mais suave e realista para o jogador quando ele anda com a nave durante a partida.
 
 ## Recursos Extras Utilizados
+* Detecção de colisão: utilizamos a box3 do Three.js que possui métodos para detectar colisão para gerar o bounding box dos asteroides, da Falcon e da TIE Fighter. Com isso, conseguimos fazer um sistema de detecção de colisão que detecta quando os tiros da Millenium acertam um inimigo, dando dano nele como efeito, se os tiros da TIE acertam a nave do jogador da mesma maneira e se algum asteroide acerta a Millenium Falcon, essas duas últimas colisões são as responsáveis por tirar dano da nave e portanto todo esse sistema de detecção de colisão montado é o que possibilita o fluxo de uma partida do nosso jogo.  
+
 * Shaders próprios: Vextex e Fragment Shaders próprios para gerar o efeito de brilho dos tiros, do propulsor da Falcon e da animação de explosão no game over e shaders customizados também para gerar o efeito de sobreposição e combinação de textura que faz o asteroide de gelo parecer feito de gelo.
 
 * Animação carregada de arquivo que é exibida em loop quando a nave do jogador é abatida, com a tela de Game Over.
 
 * Animação feita com CSS3 que é utilizada para fazer o efeito do letreiro de Star Wars na introdução do jogo.
-   
+
+## Desenvolvimento Futuro
+Para o futuro, creio que a coisa mais prioritária seja conseguir animações de explosão para usar na retirada tanto dos inimigos quanto da nave do jogador de jogo. Procuramos por dias animações decentes de explosão de graça e não encontramos nada, fato que levou a animação que é vista no jogo atual no evento de gameover ser mega simples. Creio que com certo investimento e tempo poderíamos encontrar animações de qualidade para utilizar. 
+
+Outro ponto é a expansão das mecânicas do jogo. De começo queríamos adicionar um Star Destroyer, porém os modelos encontrados tornavam tudo pesado demais e geravam uma série de problemas e empecilhos durante o funcionamento do jogo, de forma que a equipe optou por ignorar a utilização dessa nave inimiga e pensar em como mudar o jogo para encaixa-la posteriormente, já que nosso tempo para desenvolver a parte da disciplina não é infinito. Adicionar chefes que vem de forma aleatória, como a nave de Vader, elementos que ficam estáticos no espaço para dificultar a movimentação, mais inimigos na tela para aumentar a dificuldade. Tudo isso fica para a futura expansão do jogo.
+
+Também é de interesse da equipe no futuro melhorar a otimização e jogabilidade do jogo. Provavelmente por inexperiência nessa área nosso jogo acaba sendo muito mais pesado do que idealmente deveria, sendo que em máquinas mais modestas sua taxa de frames por segundo cai consideravelmente já. É de suma importância buscar uma forma de aumentar os recursos no jogo e diminuir o consumo que ele está apresentando para deixa-lo mais acessível e jogável possível. 
+
+E por fim, para o futuro é imperativo a implementação de uma maneira de guardar a pontuação das partidas, para gerar rankings e outras formas de competição, dado que é um jogo com o objetivo principal de acumular pontos para competição consigo mesmo ou com outras pessoas. 
