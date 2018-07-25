@@ -9,7 +9,7 @@ O projeto foi desenvolvido utilizando tecnologias front-end web, HTML, CSS e JS.
 
 Precisamos estudar algumas teorias e técnicas de CG para incrementar no desenvolvimento do jogo a pedidos do professor. (Sim, isso mesmo! Definir matrizes no braço, fazer shader próprio... Choramos algumas vezes, mas sobrevivemos.)
 
-Pra deixar o jogo ainda mais temático acrescentamos uma animação do letreiro inicial de Star Wars, usando CSS3 que foi baseado nesse (site)[https://goo.gl/vF2xc7], com algumas alterações. Frufru é com a [Aléssia](https://github.com/AlessiaMelo) mesmo! 
+Pra deixar o jogo ainda mais temático acrescentamos uma animação do letreiro inicial de Star Wars, usando CSS3 que foi baseado nesse [site](https://goo.gl/vF2xc7), com algumas alterações. Frufru é com a [Aléssia](https://github.com/AlessiaMelo) mesmo! 
 
 A divisão de tarefas foi feita da seguinte maneira, um projeto na plataforma Meistertask foi criado (https://www.meistertask.com/app/dashboard) onde ficou uma espécie de quadro kanban dividido em blacklog obrigatório, opcional, tarefas sendo feitas, tarefas sendo testadas e tarefas completadas. Tudo que era ideia ou necessário era jogado nos backlogs e os membros da equipe iam puxando tarefas conforme pudessem/quisessem. Assim, pudemos manter uma organização fácil do que deveria ser feito e obtivemos um desenvolvimento ágil. 
 
