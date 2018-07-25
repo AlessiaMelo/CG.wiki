@@ -7,7 +7,9 @@ A gigantesca equipe do projeto é composta por [Aléssia](https://github.com/Ale
 ## Desenvolvimento do Projeto
 O projeto foi desenvolvido utilizando tecnologias front-end web, HTML, CSS e JS. Em especial, praticamente tudo que se trata do jogo em si, tanto no visual quanto nas mecânicas foram feitos com a biblioteca Three.js (https://threejs.org/). Além disso, uma extensão da mesma foi utilizada, a ThreeX (http://www.threejsgames.com/extensions/), que possui funcionalidades mais específicas para jogos. Nos utilizamos dessa extensão para produzir os tiros laser através de uma modificação nossa em um arquivo que provia a classe Laserbeam, que são os tiros laser no jogo.
 
-Utilizamos também recursos de CG e animação do próprio CSS3 para produzir o texto característico de introdução de Star Wars que sobe no começo do jogo.
+Precisamos estudar algumas teorias e técnicas de CG para incrementar no desenvolvimento do jogo a pedidos do professor. (Sim, isso mesmo! Definir matrizes no braço, fazer shader próprio... Choramos algumas vezes, mas sobrevivemos.)
+
+Pra deixar o jogo ainda mais temático acrescentamos uma animação do letreiro inicial de Star Wars, usando CSS3 que foi baseado nesse (site) [https://code4coders.wordpress.com/2017/03/09/desenvolvendo-intro-do-filme-star-wars-com-html-css3-javascript/] , com algumas alterações. Frufru é com a [Aléssia](https://github.com/AlessiaMelo) mesmo! 
 
 A divisão de tarefas foi feita da seguinte maneira, um projeto na plataforma Meistertask foi criado (https://www.meistertask.com/app/dashboard) onde ficou uma espécie de quadro kanban dividido em blacklog obrigatório, opcional, tarefas sendo feitas, tarefas sendo testadas e tarefas completadas. Tudo que era ideia ou necessário era jogado nos backlogs e os membros da equipe iam puxando tarefas conforme pudessem/quisessem. Assim, pudemos manter uma organização fácil do que deveria ser feito e obtivemos um desenvolvimento ágil. 
 
